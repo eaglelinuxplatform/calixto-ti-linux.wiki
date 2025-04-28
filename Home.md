@@ -6,7 +6,7 @@
    | :--- | :--- |
    | 4.1.18 | `Ubuntu 16.04` |
    | 4.19.94 | `Ubuntu 18.04` |
-
+   | 6.1.46 | `Ubuntu 22.04` |
 > **Ensuring the git installed in host machine**  
  
     sudo apt-get install git
@@ -23,6 +23,7 @@
    | :--- | 
    | 4.1.18 |
    | 4.19.94 |
+   | 6.1.46 |
       
 > **Clone Linux Sources**
 
@@ -38,13 +39,17 @@
 
 ## 2. Toolchain Settings
 
-> **Setting up toolchain and compiler for the build**
+> **Setting up toolchain and compiler for the build (For 4.1.18 & 4.19.94 Kernel)**
 
     export PATH=/opt/gcc-linaro-arm-linux-gnueabihf-4.9-2014.09_linux/bin:$PATH
 >
     export ARCH=arm
 >
     export CROSS_COMPILE=arm-linux-gnueabihf-
+
+> **Setting up toolchain and compiler for the build (For 6.1.46 Kernel)**
+   
+    source <SDK_INSTALLED_DIR>environment-setup-cortexa8hf-neon-poky-linux-gnueabi
 
 ## 3. Build Kernel
 
